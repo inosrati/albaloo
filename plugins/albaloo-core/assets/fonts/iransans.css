@@ -1,0 +1,29 @@
+/*
+ * فونت متغیر ایران‌سنس (IRANSansX) — منبع مرکزی و مشترکِ کل سایت.
+ * توسط ماژول فونتِ افزونه‌ی Albaloo Core و با هندل «albaloo-font» بارگذاری می‌شود.
+ * یک فایل، شاملِ کل بازه‌ی وزن (۱۰۰ تا ۱۰۰۰) و محور DOTS (۰ تا ۸).
+ */
+@font-face {
+	font-family: "IRANSansX";
+	src: url("IRANSansXV.woff2") format("woff2"),
+	     url("IRANSansXV.woff") format("woff");
+	font-weight: 100 1000;
+	font-style: normal;
+	font-display: swap;
+}
+
+/*
+ * کلاس‌های کمکی محور «DOTS» فونت (حالت نقطه‌های حروف فارسی).
+ * چون DOTS محوری مستقل از وزن است، وزن (font-weight) دست‌نخورده باقی می‌ماند.
+ * روی هر بلاک/عنصر قابل استفاده‌اند؛ در ویرایشگر بلاک از بخش
+ * «Advanced → Additional CSS class(es)» مثلاً کلاس dots-3 را اضافه کنید.
+ */
+.dots-0 { font-variation-settings: "DOTS" 0; }
+.dots-1 { font-variation-settings: "DOTS" 1; }
+.dots-2 { font-variation-settings: "DOTS" 2; }
+.dots-3 { font-variation-settings: "DOTS" 3; }
+.dots-4 { font-variation-settings: "DOTS" 4; }
+.dots-5 { font-variation-settings: "DOTS" 5; }
+.dots-6 { font-variation-settings: "DOTS" 6; }
+.dots-7 { font-variation-settings: "DOTS" 7; }
+.dots-8 { font-variation-settings: "DOTS" 8; }

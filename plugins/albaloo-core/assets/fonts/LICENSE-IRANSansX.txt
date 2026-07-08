@@ -1,0 +1,17 @@
+IRANSansX / IRANSans Variable font
+==================================
+
+فونت ایران‌سنس (IRANSans / IRANSansX) توسط «فونت‌ایران» (Fontiran / موسسه تبریزی)
+عرضه شده است. این فونت دارای مجوز اختصاصی است و تحت مجوز GPL منتشر نمی‌شود.
+
+- استفاده شخصی و روی وب معمولاً رایگان است، اما توزیع مجدد فایل فونت و استفاده‌ی
+  تجاری ممکن است تابع شرایط فونت‌ایران باشد.
+- پیش از توزیع عمومی این مخزن یا محصول، از داشتن مجوز معتبر برای فایل فونت مطمئن شوید.
+- برای جایگزینی فونت کافی است فایل‌های IRANSansXV.woff2 و IRANSansXV.woff را در همین
+  پوشه با نسخه‌ی مجاز خود جایگزین کنید؛ نام فایل‌ها را تغییر ندهید.
+
+متن و شرایط رسمی مجوز: https://fontiran.com
+
+The IRANSans/IRANSansX font is proprietary (Fontiran). It is NOT distributed
+under the GPL. Ensure you hold a valid license before redistributing the font
+files or using them commercially.
